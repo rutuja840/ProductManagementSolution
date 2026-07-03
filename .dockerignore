@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+.git/
+**/bin/
+**/obj/
+*.md
+.nuget/
+.env
+Dockerfile
+API/Dockerfile.txt
+src/API/Dockerfile
